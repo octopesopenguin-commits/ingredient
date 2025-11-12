@@ -1,0 +1,6 @@
+
+{
+  "name": "Recipe Ingredient Collector",
+  "description": "An app to collect ingredient names and their amounts, and display them in a list.",
+  "requestFramePermissions": []
+}
